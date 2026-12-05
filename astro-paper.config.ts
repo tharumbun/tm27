@@ -23,13 +23,13 @@ export default defineAstroPaperConfig({
     showBackButton: true,
     editPost: {
       enabled: true,
-      url: "https://github.com/satnaing/astro-paper/edit/main/",
+      url: "https://github.com/kokitree",
     },
     search: "pagefind",
     toc: true,
   },
   socials: [
-    { name: "github",   url: "https://github.com/satnaing/astro-paper" },
+    { name: "github",   url: "https://github.com/kokitree" },
     { name: "x",        url: "https://x.com/tharum" },
     { name: "linkedin", url: "https://www.linkedin.com/in/tharumbun/" },
     { name: "mail",     url: "mailto:tharum@gmail.com" },
