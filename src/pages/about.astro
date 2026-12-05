@@ -1,36 +1,49 @@
 ---
-import { getEntry, render } from "astro:content";
-import Layout from "@/layouts/Layout.astro";
-import Header from "@/components/Header.astro";
-import Breadcrumb from "@/components/Breadcrumb.astro";
-import Main from "@/components/Main.astro";
-import Footer from "@/components/Footer.astro";
-import config from "@/config";
-
-const about = await getEntry("pages", "about");
-
-if (!about) {
-  throw new Error(
-    "Missing content entry: `about.md` or `about.mdx` in `src/content/pages/`"
-  );
-}
-
-const { Content } = await render(about);
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { SITE } from "../lib/blog-data.js";
 ---
 
-<Layout
-  title={`${about.data.title} | ${config.site.title}`}
-  description={about.data.description}
-  ogImage={about.data.ogImage}
-  canonicalURL={about.data.canonicalURL}
+<BaseLayout
+  title={`About - ${SITE.name}`}
+  description={`About ${SITE.name}: a career spanning journalism, technology, and entrepreneurship in Cambodia.`}
+  canonical="/about"
 >
-  <Header />
+  <div class="mx-auto max-w-3xl px-5 py-12">
+    <Breadcrumbs items={[{ label: "Home", to: "/" }, { label: "About" }]} />
 
-  <Breadcrumb />
+    <header class="mt-6">
+      <div class="text-xs font-medium uppercase tracking-[0.2em] text-primary">About</div>
+      <h1 class="mt-2 font-serif text-5xl font-semibold leading-[1.05]">
+      Tharum is a netpreneur, writer, photographer, and media co-founder.
+      </h1>
+    </header>
 
-  <Main pageTitle={about.data.title} class="app-prose">
-    <Content />
-  </Main>
+    <div class="prose-article mt-10">
+      <p>
+        He is a multifaceted figure in Cambodia's digital landscape, with a career spanning
+        journalism, communication, technology, and entrepreneurship. His journey began in 2004.
+      </p>
 
-  <Footer />
-</Layout>
+  <img src="/tharum_bun.jpg" alt="Tharum Bun" />
+
+      <h2>Early days in media and online ventures</h2>
+      <p>
+        Tharum's early involvement in the media industry shines through his contributions to the
+        Phnom Penh Post, Cambodia's oldest English-language newspaper, where he penned articles on
+        business and technology. This period nurtured his understanding of Cambodia's evolving
+        landscape and the potential of digital solutions. His entrepreneurial spirit further
+        blossomed with the title "netpreneur," hinting at early forays into online ventures.
+      </p>
+
+      <h2>Innovation and collaboration</h2>
+      <p>
+        In 2007, Tharum took a significant step, initiating and organizing the first BarCamp Phnom
+        Penh. This technology conference brought together developers, designers, and enthusiasts,
+        fostering collaboration and knowledge sharing. This event stands as a testament to his
+        commitment to nurturing innovation and community building within the Cambodian tech
+        ecosystem.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

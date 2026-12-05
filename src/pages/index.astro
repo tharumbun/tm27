@@ -1,138 +1,238 @@
 ---
-import { getCollection } from "astro:content";
-import { getRelativeLocaleUrl } from "astro:i18n";
-import IconRss from "@/assets/icons/IconRss.svg";
-import IconArrowRight from "@/assets/icons/IconArrowRight.svg";
-import Layout from "@/layouts/Layout.astro";
-import Header from "@/components/Header.astro";
-import Footer from "@/components/Footer.astro";
-import Socials from "@/components/Socials.astro";
-import Card from "@/components/Card.astro";
-import LinkButton from "@/components/LinkButton.astro";
-import { getSortedPosts } from "@/utils/getSortedPosts";
-import { useTranslations } from "@/i18n";
-import config from "@/config";
+import { Image } from "astro:assets";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PostCard from "../components/PostCard.astro";
+import Newsletter from "../components/Newsletter.astro";
+import Icon from "../components/Icon.astro";
+import autumnScene from "../assets/autumn-scene.webp";
+import {
+  SITE,
+  categories,
+  featuredPost,
+  sortedPosts,
+  getAuthor,
+  getCategory,
+  formatDate,
+} from "../lib/blog-data.js";
 
-const { socials, posts: postsConfig } = config;
-
-const locale = Astro.currentLocale ?? config.site.lang;
-const t = useTranslations(locale);
-
-const posts = await getCollection("posts");
-const sortedPosts = getSortedPosts(posts);
-const featuredPosts = sortedPosts.filter(({ data }) => data.featured);
-const recentPosts = sortedPosts.filter(({ data }) => !data.featured);
-const homePath = getRelativeLocaleUrl(locale, "");
+const featured = await featuredPost();
+const featuredAuthor = getAuthor(featured.author);
+const featuredCategory = getCategory(featured.category);
+const latest = (await sortedPosts()).filter((post) => post.slug !== featured.slug);
 ---
 
-<Layout>
-  <Header />
-  <main
-    id="main-content"
-    data-layout="index"
-    data-home-path={homePath}
-    class="app-layout my-1"
-  >
-    <section id="hero" class="border-border border-b pt-8 pb-6">
-      <h1 class="my-4 inline-block text-4xl font-bold sm:my-8 sm:text-5xl">
-        Mingalaba
-      </h1>{" "}
-      <a
-        target="_blank"
-        href={`${import.meta.env.BASE_URL.replace(/\/?$/, "/")}rss.xml`}
-        class="inline-block"
-        aria-label="RSS Feed"
-        title="RSS Feed"
-      >
-        <IconRss
-          width={20}
-          height={20}
-          class="stroke-accent scale-125 stroke-3 rtl:-rotate-90"
-        />
-        <span class="sr-only">RSS Feed</span>
-      </a>
-
-      <p>
-        AstroPaper is a minimal, responsive, accessible and SEO-friendly Astro
-        blog theme. This theme follows best practices and provides accessibility
-        out of the box. Light and dark mode are supported by default. Moreover,
-        additional color schemes can also be configured.
-      </p>
-      <p class="mt-2">
-        Read the blog posts or check{" "}
-        <LinkButton
-          class="hover:text-accent underline decoration-dashed underline-offset-4"
-          href="https://github.com/satnaing/astro-paper#readme"
-        >
-          README
-        </LinkButton>{" "}
-        for more info.
-      </p>
-      {
-        socials.length > 0 && (
-          <div class="mt-4 flex max-sm:flex-col sm:items-center">
-            <div class="me-2 mb-1 whitespace-nowrap sm:mb-0">
-              {t.home.socialLinks}:
-            </div>
-            <Socials />
-          </div>
-        )
-      }
-    </section>
-
-    {
-      featuredPosts.length > 0 && (
-        <section
-          id="featured"
-          class:list={[
-            "pt-12 pb-6",
-            { "border-border border-b": recentPosts.length > 0 },
-          ]}
-        >
-          <h2 class="text-2xl font-semibold tracking-wide">
-            {t.home.featured}
-          </h2>
-          <ul>
-            {featuredPosts.map(data => (
-              <Card variant="h3" {...data} />
-            ))}
-          </ul>
-        </section>
-      )
-    }
-
-    {
-      recentPosts.length > 0 && (
-        <section id="recent-posts" class="pt-12 pb-6">
-          <h2 class="text-2xl font-semibold tracking-wide">
-            {t.home.recentPosts}
-          </h2>
-          <ul>
-            {recentPosts.slice(0, postsConfig.perIndex).map(data => (
-              <Card variant="h3" {...data} />
-            ))}
-          </ul>
-        </section>
-      )
-    }
-
-    <div class="my-8 text-center">
-      <LinkButton href={getRelativeLocaleUrl(locale, "posts")}>
-        {t.home.allPosts}
-        <IconArrowRight class="inline-block rtl:-rotate-180" />
-      </LinkButton>
+<BaseLayout
+  title={`${SITE.name} - Musings from the heart of Cambodia`}
+  description={SITE.description}
+  canonical="/"
+  flushFooter
+>
+  <section class="relative -mt-[calc(4rem+2px)] min-h-[calc(100svh-2rem)] overflow-hidden border-b border-border/60 pt-[calc(4rem+2px)] sm:min-h-[760px]">
+    <Image
+      src={autumnScene}
+      alt=""
+      class="absolute inset-0 h-full w-full object-cover object-center"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+      width={1600}
+      widths={[640, 960, 1280, 1600]}
+      sizes="100vw"
+      format="webp"
+      quality={50}
+    />
+    <div
+      aria-hidden="true"
+      class="absolute inset-0 bg-[linear-gradient(90deg,oklch(0.1_0.02_70_/_0.68),oklch(0.16_0.02_80_/_0.38)_46%,oklch(0.98_0.01_90_/_0.1))] dark:bg-[linear-gradient(90deg,oklch(0.08_0.01_70_/_0.78),oklch(0.08_0.01_70_/_0.52)_48%,oklch(0.08_0.01_70_/_0.18))]"
+    />
+    <div
+      aria-hidden="true"
+      class="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black/45 via-black/18 to-transparent"
+    />
+    <div
+      aria-hidden="true"
+      class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-background via-background/72 to-transparent"
+    />
+    <div class="relative mx-auto flex min-h-[calc(100svh-6rem)] max-w-6xl items-center px-5 py-20 sm:min-h-[680px] sm:py-24">
+      <div class="max-w-4xl text-white drop-shadow-[0_1px_18px_rgba(0,0,0,0.28)]">
+        <h1 class="font-serif text-[2.5rem] font-medium leading-[1.02] sm:text-6xl lg:text-7xl">
+        Musings
+          <span class="italic text-white"> from the</span>
+          <span class="italic text-white"> heart</span> of
+          <span class="italic text-white"> Cambodia</span>.
+        </h1>
+        <p class="mt-8 max-w-xl text-lg leading-relaxed text-white/86">
+          Writings, photography, and everything in between, occasionally from Phnom Penh.
+        </p>
+        <div class="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
+          <a
+            href={`/tags/photolog`}
+            class="group inline-flex items-center gap-2 border-b border-white pb-1 text-sm font-medium text-white hover:border-white/70 hover:text-white/82"
+          >
+            Start here and now
+            <Icon name="arrow-right" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+          </a>
+          <a href="/blog" class="text-sm text-white/76 hover:text-white">
+            Or browse the archive
+          </a>
+        </div>
+      </div>
     </div>
-  </main>
-  <Footer />
-</Layout>
+  </section>
+
+  <section class="border-b border-border/60">
+    <div class="mx-auto max-w-6xl px-5 py-16">
+      <div class="mb-6 flex items-center justify-between">
+        <div class="text-xs font-medium uppercase tracking-wider text-muted-foreground">Featured</div>
+        <a href="/blog" class="text-xs text-muted-foreground hover:text-foreground">All writing &rarr;</a>
+      </div>
+      <article class="grid gap-10 lg:grid-cols-2">
+        <a href={`/blog/${featured.slug}`} class="group block" aria-label={`Read ${featured.title}`}>
+
+<div class="aspect-[4/3] overflow-hidden rounded-md bg-muted">
+  {
+    featured.thumbnail ? (
+      <Image
+        src={featured.thumbnail}
+        alt=""
+        class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+        width={720}
+        widths={[372, 560, 720]}
+        sizes="(min-width: 1024px) 560px, calc(100vw - 40px)"
+        format="webp"
+        quality={64}
+      />
+    ) : featured.ogImage ? (
+      <img
+        src={featured.ogImage}
+        alt=""
+        class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+        loading="lazy"
+        decoding="async"
+      />
+    ) : null
+  }
+</div>
+
+
+        </a>
+        <div class="flex flex-col justify-center">
+          <div class="flex items-center gap-3 text-xs uppercase tracking-wider text-muted-foreground">
+            {
+              featuredCategory && (
+                <a href={`/categories/${featuredCategory.slug}`} class="inline-flex min-h-9 items-center text-primary hover:underline">
+                  {featuredCategory.name}
+                </a>
+              )
+            }
+            <span>&middot;</span>
+            <time datetime={featured.date}>{formatDate(featured.date)}</time>
+          </div>
+          <a href={`/blog/${featured.slug}`} class="mt-2 block py-1">
+            <h2 class="font-serif text-3xl font-semibold leading-tight hover:text-primary sm:text-4xl">
+              {featured.title}
+            </h2>
+          </a>
+          <p class="mt-4 text-lg text-muted-foreground">{featured.excerpt}</p>
+          <div class="mt-6 flex items-center gap-3 text-sm text-muted-foreground">
+            {
+              featuredAuthor && (
+                <>
+                  <img
+                    src={featuredAuthor.avatar}
+                    alt=""
+                    width="28"
+                    height="28"
+                    class="h-7 w-7 rounded-full"
+                  />
+                  <a href={`/authors/${featuredAuthor.slug}`} class="hover:text-foreground">{featuredAuthor.name}</a>
+                  <span>&middot;</span>
+                </>
+              )
+            }
+            <span>{featured.readingTime} min read</span>
+          </div>
+          <a href={`/blog/${featured.slug}`} class="mt-6 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+            Read the essay <Icon name="arrow-right" class="h-3.5 w-3.5" />
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-5 py-16" data-home-latest>
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <h2 class="font-serif text-2xl font-semibold">Latest</h2>
+      <div class="flex flex-wrap gap-2">
+        <button
+          type="button"
+          data-home-filter=""
+          class="rounded-full border px-3 py-1 text-xs transition-colors border-foreground bg-foreground text-background"
+        >
+          All
+        </button>
+        {
+          categories.map((category) => (
+            <button
+              type="button"
+              data-home-filter={category.slug}
+              class="rounded-full border px-3 py-1 text-xs transition-colors border-border text-muted-foreground hover:text-foreground"
+            >
+              {category.name}
+            </button>
+          ))
+        }
+      </div>
+    </div>
+
+    <div data-home-empty class="mt-12 rounded-md border border-dashed border-border py-16 text-center text-muted-foreground" hidden>
+      Nothing here yet in this section.
+    </div>
+
+    <div class="mt-10 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+      {latest.map((post, index) => <PostCard post={post} hidden={index >= 6} />)}
+    </div>
+
+    <div class="mt-12 text-center">
+      <a href="/blog" class="inline-flex items-center gap-2 rounded-md border border-border px-5 py-2.5 text-sm font-medium hover:bg-muted">
+        Browse the archive <Icon name="arrow-right" class="h-3.5 w-3.5" />
+      </a>
+    </div>
+  </section>
+
+  <Newsletter />
+</BaseLayout>
 
 <script>
-  document.addEventListener("astro:page-load", () => {
-    const indexLayout = (document.querySelector("#main-content") as HTMLElement)
-      ?.dataset;
-    const baseRoot = import.meta.env.BASE_URL.replace(/\/?$/, "/");
-    if (indexLayout?.layout) {
-      sessionStorage.setItem("backUrl", indexLayout.homePath ?? baseRoot);
-    }
-  });
+  const latest = document.querySelector("[data-home-latest]");
+  if (latest) {
+    const buttons = [...latest.querySelectorAll("[data-home-filter]")];
+    const cards = [...latest.querySelectorAll("[data-post-card]")];
+    const empty = latest.querySelector("[data-home-empty]");
+    const activeClasses = ["border-foreground", "bg-foreground", "text-background"];
+    const inactiveClasses = ["border-border", "text-muted-foreground", "hover:text-foreground"];
+
+    const setActive = (button, active) => {
+      button.classList.toggle(activeClasses[0], active);
+      button.classList.toggle(activeClasses[1], active);
+      button.classList.toggle(activeClasses[2], active);
+      inactiveClasses.forEach((className) => button.classList.toggle(className, !active));
+    };
+
+    const filterCards = (category) => {
+      let visible = 0;
+      cards.forEach((card) => {
+        const match = !category || card.dataset.category === category;
+        const show = match && visible < 6;
+        card.hidden = !show;
+        if (match) visible += 1;
+      });
+      if (empty) empty.hidden = visible > 0;
+      buttons.forEach((button) => setActive(button, button.dataset.homeFilter === category));
+    };
+
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => filterCards(button.dataset.homeFilter || ""));
+    });
+  }
 </script>

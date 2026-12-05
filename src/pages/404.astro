@@ -1,35 +1,21 @@
 ---
-import Layout from "@/layouts/Layout.astro";
-import Header from "@/components/Header.astro";
-import Footer from "@/components/Footer.astro";
-import LinkButton from "@/components/LinkButton.astro";
-import { getRelativeLocaleUrl } from "astro:i18n";
-import { useTranslations } from "@/i18n";
-import config from "@/config";
-
-const locale = Astro.currentLocale ?? config.site.lang;
-const t = useTranslations(locale);
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<Layout title={`${t.notFound.title} | ${config.site.title}`}>
-  <Header />
-
-  <main
-    id="main-content"
-    class="app-layout my-1 flex flex-1 items-center justify-center"
-  >
-    <div class="mb-14 flex flex-col items-center justify-center">
-      <h1 class="text-accent text-9xl font-bold">404</h1>
-      <span aria-hidden="true"> ¯\_(ツ)_/¯ </span>
-      <p class="mt-4 text-2xl sm:text-3xl">{t.notFound.message}</p>
-      <LinkButton
-        href={getRelativeLocaleUrl(locale, "")}
-        class="my-6 text-lg underline decoration-dashed underline-offset-8"
-      >
-        {t.notFound.goHome}
-      </LinkButton>
+<BaseLayout title="Page not found - Quiet Pages" description="The page could not be found.">
+  <div class="mx-auto max-w-2xl px-5 py-32 text-center">
+    <div class="font-serif text-7xl font-semibold">404</div>
+    <h1 class="mt-4 font-serif text-2xl font-semibold">Lost in the margins</h1>
+    <p class="mt-3 text-muted-foreground">
+      The page you're looking for has wandered off. It may have been moved, retitled, or never existed at all.
+    </p>
+    <div class="mt-6 flex justify-center gap-3">
+      <a href="/" class="rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background hover:opacity-90">
+        Back home
+      </a>
+      <a href="/blog" class="rounded-md border border-border px-4 py-2 text-sm hover:bg-muted">
+        Browse the archive
+      </a>
     </div>
-  </main>
-
-  <Footer />
-</Layout>
+  </div>
+</BaseLayout>
