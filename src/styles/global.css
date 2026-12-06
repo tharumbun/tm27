@@ -46,3 +46,14 @@
     margin-inline: -4rem;
   }
 }
+
+@media (min-width: 64rem) {
+  #hero figure {
+    margin-inline: -4rem;      /* same value as your post images */
+  }
+  #hero figure img {
+    width: 100%;
+    max-height: 80vh;          /* keeps tall photos from filling the screen */
+    object-fit: cover;         /* crops to fill; use "contain" to avoid cropping */
+  }
+}
