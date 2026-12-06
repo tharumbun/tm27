@@ -1,6 +1,6 @@
 ---
-layout: ../layouts/AboutLayout.astro
 title: "Bookmarks"
+description: "Tharum's favorites"
 ---
 
 ### Some of my favorite things on the wider web:

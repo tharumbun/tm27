@@ -1,6 +1,6 @@
 ---
-layout: ../layouts/AboutLayout.astro
 title: "Work"
+description: "Some of Tharum's published writings"
 ---
 
 ### Some published work:
