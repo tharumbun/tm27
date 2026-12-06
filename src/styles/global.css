@@ -37,3 +37,12 @@
 :target {
   scroll-margin-block: 1rem;
 }
+
+/* Photos break out of the text column on large screens */
+@media (min-width: 64rem) {
+  #article img {
+    max-width: none;
+    width: calc(100% + 8rem);
+    margin-inline: -4rem;
+  }
+}
