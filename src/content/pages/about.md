@@ -5,9 +5,10 @@ description: "A bit about Tharum and this blog."
 
 He is a multifaceted figure in Cambodia's digital landscape, with a career spanning journalism, communication, technology, and entrepreneurship. His journey began in 2004.
 
-![Tharum Bun](/tharum_bun.jpg)
-
 ## Early days in media and online ventures
+
+<img src="/tharum_bun.jpg" alt="Tharum Bun" width="300"
+     style="float: left; margin: 0 1.5rem 1rem 0;" />
 
 Tharum's early involvement in the media industry shines through his contributions to the Phnom Penh Post, Cambodia's oldest English-language newspaper, where he penned articles on business and technology. This period nurtured his understanding of Cambodia's evolving landscape and the potential of digital solutions. His entrepreneurial spirit further blossomed with the title "netpreneur," hinting at early forays into online ventures.
 
