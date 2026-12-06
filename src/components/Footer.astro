@@ -22,9 +22,16 @@ const currentYear = new Date().getFullYear();
   >
     <Socials />
     <div class="my-2 flex flex-col items-center whitespace-nowrap sm:flex-row">
-      <span>{t.footer.copyright} &#169; {currentYear}</span>
+      <span><a
+  href="https://www.patreon.com/4584033/join"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="inline-block rounded-full border border-neutral-300 px-4 py-1.5 text-sm font-medium text-neutral-800 transition hover:border-neutral-900 hover:bg-neutral-900 hover:text-white dark:border-neutral-700 dark:text-neutral-200 dark:hover:border-neutral-100 dark:hover:bg-neutral-100 dark:hover:text-neutral-900"
+>
+  Join my Patreon community
+</a></span>
       <span class="hidden sm:inline">&nbsp;|&nbsp;</span>
-      <span>{t.footer.allRightsReserved}</span>
+      <span>{t.footer.copyright} &#169; {currentYear}. {t.footer.allRightsReserved}</span>
     </div>
   </div>
 </footer>
