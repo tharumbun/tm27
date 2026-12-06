@@ -58,4 +58,4 @@ Across the late 2000s through the 2020s, Tharum Bun's reporting, commentary, and
 
 ### Recent media leadership & bylines (2021–2026)
 
-**Kiripost (Co-founder, Managing Editor & Commercial Manager):** In recent years, his primary public media footprint has centered on Kiripost, covering Cambodia's startup ecosystem, digital economy, and regional media sustainability—including interviews with Cambodian tech founders and international coverage such as reporting on AI and journalism from the 2026 Social Good Summit in Manila.
+**Kiripost (Co-founder, Managing Editor & Head of Commercial):** In recent years, his primary public media footprint has centered on Kiripost, covering Cambodia's startup ecosystem, digital economy, and regional media sustainability—including interviews with Cambodian tech founders and international coverage such as reporting on AI and journalism from the 2026 Social Good Summit in Manila.
