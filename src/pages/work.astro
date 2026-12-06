@@ -9,7 +9,7 @@ import config from "@/config";
 
 const work = await getEntry("pages", "work");
 
-if (!about) {
+if (!work) {
   throw new Error(
     "Missing content entry: `work.md` or `work.mdx` in `src/content/pages/`"
   );
