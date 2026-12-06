@@ -5,7 +5,7 @@ description: "A bit about Tharum and this blog."
 
 He is a multifaceted figure in Cambodia's digital landscape, with a career spanning journalism, communication, technology, and entrepreneurship. His journey began in 2004.
 
-![Tharum Bun](/tharum_bun.jpg)
+![Tharum Bun](../../assets/tharum_bun.jpg)
 
 ## Early days in media and online ventures
 
