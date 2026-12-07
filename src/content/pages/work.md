@@ -3,7 +3,7 @@ title: "Work"
 description: "Some of Tharum's published writings"
 ---
 
-## Selection of My Published Work
+## Selection of my published work
  
 - [Manila Summit Warns Against Race to Superintelligence; Fight Back Tech Oligarchy, It Says](https://kiripost.com/stories/manila-summit-warns-against-race-to-superintelligence-fight-back-tech-oligarchy-it-says)
 - [From Paris to Phnom Penh: One Vibe-Coded App to Rule All Sports](https://kiripost.com/stories/from-paris-to-phnom-penh-one-vibe-coded-app-to-rule-all-sports)
@@ -16,7 +16,7 @@ description: "Some of Tharum's published writings"
 - [Building Bridges Between Cambodia and Israel](https://kiripost.com/stories/cambodia-israel-relations)
 - [Asia’s Lasting Love Affair with Honda Super Cub](https://kiripost.com/stories/asia-lasting-love-affair-with-honda-super-cub)
  
-## The Interviews
+## The interviews
  
 - [Cambodia’s First Starlink Deployed from Vanilla Farm](https://kiripost.com/stories/cambodia-first-space-x-starlink-deployed-from-vanilla-farm-dara-chan)
 - [Pharmacist-Turned Entrepreneur Dreams of Safe Drugs for All](https://kiripost.com/stories/cambodia-chea-vireak-pharmacist-turned-entrepreneur-dreams-of-safe-drugs-for-all)
