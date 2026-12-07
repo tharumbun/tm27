@@ -21,7 +21,6 @@ export default defineAstroPaperConfig({
     dynamicOgImage: true,
     showArchives: true,
     showBackButton: true,
-    },
     search: "pagefind",
     toc: true,
   },
