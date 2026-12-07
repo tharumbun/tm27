@@ -5,6 +5,10 @@ description: "Some of Tharum's published writings"
 
 ## Selection of My Published Work
  
+- [Manila Summit Warns Against Race to Superintelligence; Fight Back Tech Oligarchy, It Says](https://kiripost.com/stories/manila-summit-warns-against-race-to-superintelligence-fight-back-tech-oligarchy-it-says)
+- [From Paris to Phnom Penh: One Vibe-Coded App to Rule All Sports](https://kiripost.com/stories/from-paris-to-phnom-penh-one-vibe-coded-app-to-rule-all-sports)
+- [A New Wave Pushing the Old to Shore: How a Startup in Cambodia Takes on AI to Leapfrog](https://kiripost.com/stories/new-wave-pushing-to-shore-startup-cambodia-takes-on-ai)
+- [From Tokyo to Phnom Penh with Photography Passion and Purpose](https://kiripost.com/stories/from-japan-tokyo-to-cambodia-phnom-penh-with-photography-purpose)
 - [A Cosmopolitan City of Two Coffee Powerhouses](https://kiripost.com/stories/cambodia-phnom-penh-cosmopolitan-city-of-two-coffee-powerhouses-brown-vs-starbucks)
 - [From Cambodia To Israel: Around The Start-up Nation In 120 Hours](https://kiripost.com/stories/cambodia-israel-phnom-penh-tel-aviv-start-up-nation)
 - [How a Tiny App Built in Cambodia Caught a Tech Giant’s Eye](https://kiripost.com/stories/cambodia-in-visal-libsql-studio-outerbase-cloudflare)
