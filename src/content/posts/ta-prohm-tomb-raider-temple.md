@@ -2,7 +2,7 @@
 author: tharum
 pubDatetime: 2026-07-26T15:22:00Z
 title: Ta Prohm Temple transformed by lush green moss
-postSlug: ta-prom-temple
+postSlug: ta-prhom-temple
 featured: true
 draft: false
 tags:
