@@ -114,11 +114,24 @@ const homePath = getRelativeLocaleUrl(locale, "");
       )
     }
 
-![Gumroad](https://assets.gumroad.com/vite/assets/discounts-D-R_qDDE.png)
+---
+const link = "https://gumroad.com/discover?a=82656403";
+---
 
-https://gumroad.com/discover?a=82656403
-
-Turn what you know into something you can sell with Gumroad.
+<figure style="max-width: 600px; margin: 2rem auto; text-align: center;">
+  <a href={link} target="_blank" rel="sponsored noopener">
+    <img
+      src="https://assets.gumroad.com/vite/assets/discounts-D-R_qDDE.png"
+      alt="Gumroad"
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+  <figcaption>
+    <p><a href={link} target="_blank" rel="sponsored noopener">{link}</a></p>
+    <p>Turn what you know into something you can sell with Gumroad.</p>
+    <p><small>Affiliate link: I may earn a commission.</small></p>
+  </figcaption>
+</figure>
 
 
     {
