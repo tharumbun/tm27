@@ -3,7 +3,7 @@ author: Sat Naing
 pubDatetime: 2023-01-01T15:22:00Z
 title: Meet Khmer type designer Tep Sovichet
 postSlug: cambodia-khmer-type-designer-sovichet-tep
-featured: true
+featured: false
 draft: false
 tags:
   - docs

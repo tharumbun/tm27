@@ -3,7 +3,7 @@ author: tharum
 pubDatetime: 2023-01-30T15:22:00Z
 title: Meet mathematics educator Rodwell Kov
 postSlug: rodwell
-featured: true
+featured: false
 draft: false
 tags:
   - docs
