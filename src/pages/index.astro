@@ -23,6 +23,7 @@ const sortedPosts = getSortedPosts(posts);
 const featuredPosts = sortedPosts.filter(({ data }) => data.featured);
 const recentPosts = sortedPosts.filter(({ data }) => !data.featured);
 const homePath = getRelativeLocaleUrl(locale, "");
+const link = "https://gumroad.com/discover?a=82656403";
 ---
 
 <Layout>
@@ -114,9 +115,6 @@ const homePath = getRelativeLocaleUrl(locale, "");
       )
     }
 
----
-const link = "https://gumroad.com/discover?a=82656403";
----
 
 <figure style="max-width: 600px; margin: 2rem auto; text-align: center;">
   <a href={link} target="_blank" rel="sponsored noopener">
