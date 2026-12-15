@@ -8,9 +8,12 @@ He is a multifaceted figure in Cambodia's digital landscape, with a career spann
 
 ## Early days in media and online ventures
 
-<img src="/tharum_bun.jpg" alt="Tharum Bun" width="300"
-     style="float: right; margin: 0 1.5rem 1rem 0;" />
-Portrait by [Zakaria Zainal](https://www.zakariazainalphoto.com/)
+<figure style="float: right; max-width: 300px; margin: 0 0 1rem 1.5rem;">
+  <img src="/tharum_bun.jpg" alt="Tharum Bun" width="300" style="display: block; width: 100%; height: auto;" />
+  <figcaption style="margin-top: 0.4rem; font-size: 0.85rem; color: #666;">
+    Portrait by <a href="https://www.zakariazainalphoto.com/">Zakaria Zainal</a>
+  </figcaption>
+</figure>
 
 Tharum's early involvement in the media industry shines through his contributions to the Phnom Penh Post, Cambodia's oldest English-language newspaper, where he penned articles on business and technology. This period nurtured his understanding of Cambodia's evolving landscape and the potential of digital solutions. His entrepreneurial spirit further blossomed with the title "netpreneur," hinting at early forays into online ventures.
 
