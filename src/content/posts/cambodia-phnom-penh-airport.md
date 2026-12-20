@@ -7,7 +7,7 @@ postSlug: techo-int-airport
 featured: false
 draft: false
 tags:
-  - moments
+  - photolog
 description:
   This set of photographs captures Techo International Airport, Cambodia’s new world-class gateway near Phnom Penh, showcasing its modern architecture, expansive design, and role in strengthening connectivity, tourism, and economic growth.
 ---

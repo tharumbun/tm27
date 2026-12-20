@@ -12,6 +12,8 @@ description:
   A visual journey through the heart of Phnom Penh, capturing the everyday rhythm, resilience, and raw beauty found in its cityscape.
 ---
 
+A visual journey through the heart of Phnom Penh, capturing the everyday rhythm, resilience, and raw beauty found in its cityscape.
+
 Golden spires glisten,  
 Rain whispers on silver stones—  
 Moon crowns the palace.
