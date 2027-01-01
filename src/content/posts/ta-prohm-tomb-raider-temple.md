@@ -7,14 +7,12 @@ featured: true
 draft: false
 tags:
   - photolog
-ogImage: "https://cdn.tharum.com/img/siemreap/R0005087.JPG"
+ogImage: "https://images.unsplash.com/photo-1785132274812-a95b9478c8d9"
 description:
   It's July 2026. It's rainsy season in Cambodia. 
 ---
 
 Everything turned green. Even the ancient stones turned green.
-
-[Shot with Ricoh GR IIIx](https://tharum.com/blog/ricoh-griiix-review/)
 
 ![Cambodia's Ta Prohm Temple](https://images.unsplash.com/photo-1785137576139-8ed96840bf9d "Cambodia's Ta Prohm temple transformed by lush green moss")
 Cambodia's Ta Prohm temple transformed by lush green moss
@@ -29,4 +27,4 @@ Cambodia's Ta Prohm temple transformed by lush green moss
 
 ![Cambodia's Ta Prohm Temple](https://images.unsplash.com/photo-1785132274812-a95b9478c8d9 "Cambodia's Ta Prohm temple transformed by lush green moss")
 
-![Cambodia's Ta Prohm Temple](https://images.unsplash.com/photo-1785132274812-a95b9478c8d9 "Cambodia's Ta Prohm temple transformed by lush green moss")
+[Shot with Ricoh GR IIIx](https://tharum.com/blog/ricoh-griiix-review/)
