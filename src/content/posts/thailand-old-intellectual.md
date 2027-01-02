@@ -55,12 +55,10 @@ You can read it here: [Displaced residents appeal for peace amid the Cambodia-Th
 
 *Updated: 22 August 2025*
 
-Must-read: [Thongchai Winichakul on the Cambodia-Thailand Border Conflict](https://thediplomat.com/2025/08/thongchai-winichakul-on-the-cambodia-thailand-border-conflict/)
+Must-read: 
 
-[Book Review: Infiltrating Society: The Thai Military’s Internal Security Affairs](https://www.newmandala.org/book-review/infiltrating-society-the-thai-militarys-internal-security-affairs/)
+> [Book Review: Infiltrating Society: The Thai Military’s Internal Security Affairs](https://www.newmandala.org/book-review/infiltrating-society-the-thai-militarys-internal-security-affairs/)
 
-![Infiltrating Society](https://www.newmandala.org/wp-content/uploads/2021/03/BM596.jpeg)
-
-Also: 
+> ![Infiltrating Society](https://www.newmandala.org/wp-content/uploads/2021/03/BM596.jpeg)
 
 > [Anti-university Thongchai Winichakul: Mekong Review](https://mekongreview.com/antiuniversity/)
