@@ -18,15 +18,15 @@ Golden spires glisten,
 Rain whispers on silver stones—  
 Moon crowns the palace.
 
-![Royal Palace in Phnom Penh](https://cdn.tharum.com/img/R0000790.jpg)
+![Royal Palace in Phnom Penh](https://tharum.com/img/R0000790.jpg)
 
-![Royal Palace in Phnom Penh](https://cdn.tharum.com/img/R0000784.jpg)
+![Royal Palace in Phnom Penh](https://tharum.com/img/R0000784.jpg)
 
-![Royal Palace in Phnom Penh](https://cdn.tharum.com/img/R0000789.jpg)
+![Royal Palace in Phnom Penh](https://tharum.com/img/R0000789.jpg)
 
-![Royal Palace in Phnom Penh](https://cdn.tharum.com/img/phnom-penh-royal-palace.jpg)
+![Royal Palace in Phnom Penh](https://tharum.com/img/phnom-penh-royal-palace.jpg)
 
-![Royal Palace in Phnom Penh](https://cdn.tharum.com/img/R0000785.jpg)
+![Royal Palace in Phnom Penh](https://tharum.com/img/R0000785.jpg)
 
 In this batch, I used darktable for post-production.
 Color Negative: Kodak Gold 200 recipe

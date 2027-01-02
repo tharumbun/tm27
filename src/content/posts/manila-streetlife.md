@@ -7,34 +7,36 @@ featured: false
 draft: false
 tags:
   - photolog
-ogImage: "https://cdn.tharum.com/img/manila/R0001474_01.jpg"
+ogImage: "https://tharum.com/img/R0001474_01.jpg"
 description:
-  Manila street life is a visual journey through the heart of cities, capturing the everyday rhythm, resilience, and raw beauty found on its bustling streets.
+  Manila street life is a visual journey through the heart of cities.
 ---
 
-<p>Jeepneys blaze neon,</p>
-<p>Street vendors hum night-warm songs</p>
-<p>City heartbeat drums.</p>
+Jeepneys blaze neon,
 
-<img src="https://cdn.tharum.com/img/manila/R0001659_01.jpg" alt="Manila street life" loading="lazy" />
+Street vendors hum night-warm songs
 
-<img src="https://cdn.tharum.com/img/manila/R0001656_01.jpg" alt="Manila street life" loading="lazy" />
+City heartbeat drums.
 
-<img src="https://cdn.tharum.com/img/manila/R0001581_01.jpg" alt="Manila street life" loading="lazy" />
+<img src="https://tharum.com/img/R0001659_01.jpg" alt="Manila street life" loading="lazy" />
 
-<img src="https://cdn.tharum.com/img/manila/R0001547_01.jpg" alt="Manila street life" loading="lazy" />
+<img src="https://tharum.com/img/R0001656_01.jpg" alt="Manila street life" loading="lazy" />
 
-<img src="https://cdn.tharum.com/img/manila/R0001528_01.jpg" alt="Manila street life" loading="lazy" />
+<img src="https://tharum.com/img/R0001581_01.jpg" alt="Manila street life" loading="lazy" />
 
-<img src="https://cdn.tharum.com/img/manila/R0001508_01.jpg" alt="Manila street life" loading="lazy" />
+<img src="https://tharum.com/img/R0001547_01.jpg" alt="Manila street life" loading="lazy" />
 
-<img src="https://cdn.tharum.com/img/manila/R0001497_01.jpg" alt="Manila street life" loading="lazy" />
+<img src="https://tharum.com/img/R0001528_01.jpg" alt="Manila street life" loading="lazy" />
 
-<img src="https://cdn.tharum.com/img/manila/R0001490_01.jpg" alt="Manila street life" loading="lazy" />
+<img src="https://tharum.com/img/R0001508_01.jpg" alt="Manila street life" loading="lazy" />
 
-<img src="https://cdn.tharum.com/img/manila/R0001475_01.jpg" alt="Manila street life" loading="lazy" />
+<img src="https://tharum.com/img/R0001497_01.jpg" alt="Manila street life" loading="lazy" />
 
-<img src="https://cdn.tharum.com/img/manila/R0001455_01.jpg" alt="Manila street life" loading="lazy" />
+<img src="https://tharum.com/img/R0001490_01.jpg" alt="Manila street life" loading="lazy" />
+
+<img src="https://tharum.com/img/R0001475_01.jpg" alt="Manila street life" loading="lazy" />
+
+<img src="https://tharum.com/img/R0001455_01.jpg" alt="Manila street life" loading="lazy" />
 
 For this batch, I used Darktable for post-production editing. Color Negative: Kodak Gold 200 recipe
 

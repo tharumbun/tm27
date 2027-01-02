@@ -7,7 +7,7 @@ featured: false
 draft: false
 tags:
   - review
-ogImage: "https://img.tharum.com/wp-content/uploads/2025/06/ricoh_griiix.jpg"
+ogImage: "https://tharum.com/img/ricoh_griiix.jpg"
 description:
   Some thoughts on using Ricoh GR IIIx
 ---
@@ -33,11 +33,11 @@ Straight out of the box, the Ricoh GR IIIx feels very solid and minimal. It slip
 After spending some quality time with the **[Ricoh GR IIIx](https://www.amazon.com/dp/B09GL1L694?tag=thrm08-20)**, I feel ready to share my thoughts about this compact yet powerful camera. If you're considering a portable camera for travel, street, or everyday photography, the GR IIIx deserves serious attention.
 
 
-### Using GR IIIx: [Ho Chi Minh street life](https://tales.tharum.com/places/ho-chi-minh-city-street/)
+### Using GR IIIx: Ho Chi Minh street life
 
-![A banh mi vendor on the Saigon street](https://cdn.tharum.com/img/saigon/R0001361.jpg)
+![A banh mi vendor on the Saigon street](https://tharum.com/img/R0001361.jpg)
 
-![Binondo in Manila](https://cdn.tharum.com/img/manila/R0001659_01.jpg)
+![Binondo in Manila](https://tharum.com/img/R0001659_01.jpg)
 
 
 Please note that these photos taken in JPEG. No post production. You can view [my photos here](https://tharum.com/blog/church-holy-sepulchre/) taken in RAW file types with post-production.

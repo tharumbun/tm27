@@ -9,7 +9,7 @@ draft: false
 tags:
   - photolog
 description:
-  A visual journey through the heart of Phnom Penh, capturing the everyday rhythm, resilience, and raw beauty found in its cityscape.
+  A visual journey through the heart of Phnom Penh.
 ---
 
 A visual journey through the heart of Phnom Penh, capturing the everyday rhythm, resilience, and raw beauty found in its cityscape.
@@ -18,13 +18,13 @@ Golden spires glisten,
 Rain whispers on silver stones—  
 Moon crowns the palace.
 
-![Royal Palace in Phnom Penh](https://cdn.tharum.com/img/phnom-penh/R0000710.jpg)
+![Royal Palace in Phnom Penh](https://tharum.com/img/R0000710.jpg)
 
-![Royal Palace in Phnom Penh](https://cdn.tharum.com/img/phnom-penh/R0000693.jpg)
+![Royal Palace in Phnom Penh](https://tharum.com/img/R0000693.jpg)
 
-![Royal Palace in Phnom Penh](https://cdn.tharum.com/img/phnom-penh/R0000700.jpg)
+![Royal Palace in Phnom Penh](https://tharum.com/img/R0000700.jpg)
 
-![Royal Palace in Phnom Penh](https://cdn.tharum.com/img/phnom-penh/R0000708.jpg)
+![Royal Palace in Phnom Penh](https://tharum.com/img/R0000708.jpg)
 
 In this batch, I used darktable for post-production.
 Color Negative: Kodak Gold 200 recipe

@@ -9,19 +9,19 @@ draft: false
 tags:
   - photolog
 description:
-  Nir Oz is a kibbutz in southern Israel, near the Gaza border. Established in 1955, it is known for its strong agricultural community, growing crops such as potatoes, carrots, and olives.
+  Nir Oz is a kibbutz in southern Israel, near the Gaza border.
 ---
 
 Nir Oz is a kibbutz in southern Israel, near the Gaza border. Established in 1955, it is known for its strong agricultural community, growing crops such as potatoes, carrots, and olives.
 
-![Nir Oz kibbutz](https://cdn.tharum.com/img/israel/_R002085.jpg)
+![Nir Oz kibbutz](https://tharum.com/img/_R002085.jpg)
 
-![Nir Oz kibbutz](https://cdn.tharum.com/img/israel/_R002082.jpg)
+![Nir Oz kibbutz](https://tharum.com/img/_R002082.jpg)
 
-![Nir Oz kibbutz](https://cdn.tharum.com/img/israel/_R002087.jpg)
+![Nir Oz kibbutz](https://tharum.com/img/_R002087.jpg)
 
-![Nir Oz kibbutz](https://cdn.tharum.com/img/israel/_R002088.jpg)
+![Nir Oz kibbutz](https://tharum.com/img/_R002088.jpg)
 
-![Nir Oz kibbutz](https://cdn.tharum.com/img/israel/_R002083.jpg)
+![Nir Oz kibbutz](https://tharum.com/img/_R002083.jpg)
 
 Shot with [Ricoh GR IIIx](https://tharum.com/blog/ricoh-griiix-review/)

@@ -18,4 +18,4 @@ Stone paths whisper tales,
 Minarets and church bells ring—  
 Faith in every breath.
 
-![Old City of Jerusalem](https://cdn.tharum.com/img/israel/_R002281.jpg)
+![Old City of Jerusalem](https://tharum.com/img/_R002281.jpg)
