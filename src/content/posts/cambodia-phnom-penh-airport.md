@@ -9,7 +9,7 @@ draft: false
 tags:
   - photolog
 description:
-  This set of photographs captures Techo International Airport, Cambodia’s new world-class gateway near Phnom Penh, showcasing its modern architecture, expansive design, and role in strengthening connectivity, tourism, and economic growth.
+  This set of photographs captures Techo International Airport, Cambodia’s new world-class gateway near Phnom Penh
 ---
 
 This set of photographs captures Techo International Airport, Cambodia’s new world-class gateway near Phnom Penh, showcasing its modern architecture, expansive design, and role in strengthening connectivity, tourism, and economic growth.
@@ -18,22 +18,22 @@ Golden arches breathe light
 Palm shadows wait for goodbye  
 A nation takes flight.
 
-![Phnom Penh Techo International Airport](/img/phnom-penh/20251129_0002.jpg)
+![Phnom Penh Techo International Airport](/img/20251129_0002.jpg)
 
-![Phnom Penh Techo International Airport](/img/phnom-penh/20251129_0003.jpg)
+![Phnom Penh Techo International Airport](/img/20251129_0003.jpg)
 
-![Phnom Penh Techo International Airport](/img/phnom-penh/20251129_0004.jpg)
+![Phnom Penh Techo International Airport](/img/20251129_0004.jpg)
 
-![Phnom Penh Techo International Airport](/img/phnom-penh/20251129_0005.jpg)
+![Phnom Penh Techo International Airport](/img/20251129_0005.jpg)
 
-![Phnom Penh Techo International Airport](/img/phnom-penh/20251129_0006.jpg)
+![Phnom Penh Techo International Airport](/img/20251129_0006.jpg)
 
-![Phnom Penh Techo International Airport](/img/phnom-penh/20251129_0007.jpg)
+![Phnom Penh Techo International Airport](/img/20251129_0007.jpg)
 
-![Phnom Penh Techo International Airport](/img/phnom-penh/20251129_0008.jpg)
+![Phnom Penh Techo International Airport](/img/20251129_0008.jpg)
 
-![Phnom Penh Techo International Airport](/img/phnom-penh/20251129_0009.jpg)
+![Phnom Penh Techo International Airport](/img/20251129_0009.jpg)
 
-![Phnom Penh Techo International Airport](/img/phnom-penh/20251129_0010.jpg)
+![Phnom Penh Techo International Airport](/img/20251129_0010.jpg)
 
-![Phnom Penh Techo International Airport](/img/phnom-penh/20251129_0011.jpg)
+![Phnom Penh Techo International Airport](/img/20251129_0011.jpg)
